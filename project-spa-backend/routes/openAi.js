@@ -82,7 +82,7 @@ router.post('/generate-resume', (req, res) => {
         port: null,
         path: '/conversationgpt4-2',
         headers: {
-            'x-rapidapi-key': '9bbd770d55mshbcbbe367ee48fa0p1a1c49jsn490561015f76',
+            'x-rapidapi-key': process.env.RAPIDAPI_KEY,
             'x-rapidapi-host': 'chatgpt-42.p.rapidapi.com',
             'Content-Type': 'application/json'
         }
